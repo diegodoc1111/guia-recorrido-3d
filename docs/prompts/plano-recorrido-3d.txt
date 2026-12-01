@@ -1,0 +1,22 @@
+GUÍA: DE UN PLANO A UN RECORRIDO 3D EN VIDEO CON CLAUDE (@soydiegoosorio)
+CÓMO USARLA: con Claude Code abierto, Blender instalado y Higgsfield conectado, pega el prompt completo.
+Claude te muestra cada resultado (cómo entendió el plano, la maqueta, la línea de cámara) y te pide tu OK
+antes de gastar créditos. Seedance 2.5 en 720p cuesta unos 7 créditos por segundo de video.
+Mis 4 recorridos (hall, habitación, sala, cocina y patio; de 3,7 a 4,7 segundos cada uno) costaron 136 créditos = 1,74 dólares.
+
+==============================================================================
+EL PROMPT COMPLETO
+==============================================================================
+
+Quiero convertir el plano de una casa en un recorrido 3D en video. Hazlo en este orden y muéstrame cada resultado antes de seguir: 1) Busca en Finca Raíz y en Airbnb anuncios de casas o apartamentos en venta que tengan plano y fotos, dame 5 links y descarga el plano y las fotos del que yo elija; si yo te paso mi propio plano (aunque sea la foto de un dibujo en una servilleta), usa ese. 2) Lee el plano y pásalo a un archivo con las medidas: muros, puertas, ventanas, cada ambiente y sus muebles. Muéstrame un dibujo de cómo lo entendiste para que yo lo corrija. 3) Con Blender (ya está instalado; manéjalo por línea de comandos, sin abrir la ventana) arma la maqueta 3D desde ese archivo: muros con los huecos de puertas y ventanas, vidrios, pisos por ambiente y muebles sencillos. Usa luz suave y el modo de color AgX para que no salga quemada, y guárdala como archivo .blend que yo pueda abrir y recorrer. 4) Dibuja una sola línea de cámara, a la altura de los ojos, que pase por todo el plano (entrada, sala, cocina, habitaciones y patio) y graba el recorrido de la maqueta en video vertical 9:16 a 30 cuadros por segundo. Muéstrame esa línea sobre el plano visto desde arriba. 5) Con Higgsfield, usa Seedance 2.5 en modo video_edit (720p, 9:16, sin audio) para volver real el recorrido: córtalo en tramos de 4 a 5 segundos, uno por ambiente, y en cada uno pide que respete exacto el movimiento de la cámara y la distribución de la maqueta, y que use los materiales, colores y muebles de las fotos del anuncio, para que el video se parezca de verdad a la propiedad. Antes de generar, dime cuántos créditos va a costar y espera mi OK. Al descargar, baja el video resultado, no el de entrada. 6) Al final arma un comparativo con la maqueta y el video real lado a lado, y dime cuánto costó todo.
+
+==============================================================================
+LOS 4 PASOS DEL VIDEO (versión corta, uno por uno)
+==============================================================================
+
+PASO 1 · "Busca anuncios de casas y apartamentos en venta que tengan plano. Dame los links."
+PASO 2 · Descarga Blender (gratis, blender.org) y luego: "Reconstruye cada plano como una maqueta 3D en Blender." + pega los links.
+PASO 3 · "Dibuja una sola línea de cámara que pase por todo el plano y graba el recorrido de la maqueta."
+PASO 4 · En la app de Claude: Personalizar → Conectores → Agregar conector personalizado →
+         Nombre: Higgsfield · URL del servidor MCP: https://mcp.higgsfield.ai/mcp
+         y luego: "Usa Seedance 2.5 para hacer todos los recorridos en video."
